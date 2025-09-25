@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Profile Page</title>
+  <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+  <main class="profile-card">
+    <header class="profile-header">
+      <img class="avatar" src="photo.jpg" alt="Profile photo">
+      <div class="profile-info">
+        <h1>Omina Ainulloeva</h1>
+        <p class="role">Software Engineer</p>
+        <p class="location">Naryn, Kyrgyzstan</p>
+
+        <button class="edit-btn">Edit Profile</button>
+
+        <section class="skills">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>Dart</span>
+          <span>C++</span>
+          <span>UI Design</span>
+        </section>
+      </div>
+    </header>
+
+    <section class="social-links">
+      <h2>Social Media</h2>
+      <nav>
+        <a href="https://www.instagram.com/__aynulloevaaa" target="_blank">Instagram</a>
+        <a href="https://github.com/Om1na1" target="_blank">GitHub</a>
+      </nav>
+    </section>
+
+    <section class="contact-form">
+      <h2>Contact Me</h2>
+      <form action="#" method="post" onsubmit="alert('Demo form – no backend connected'); return false;">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <footer class="profile-footer">
+      <p>© 2025 Omina Ainulloeva | Student Profile Page</p>
+    </footer>
+  </main>
+</body>
+</html>

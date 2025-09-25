@@ -1,0 +1,146 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f0f2f5;
+  color: #222;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* Card Container */
+.profile-card {
+  background: #fff;
+  max-width: 800px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  padding: 24px;
+}
+
+/* Header */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-info h1 {
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+.role {
+  font-size: 1rem;
+  color: #555;
+}
+
+.location {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* Edit Button */
+.edit-btn {
+  display: inline-block;
+  margin: 12px 0;
+  padding: 8px 16px;
+  background: #2b7a78;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.edit-btn:hover {
+  background: #226661;
+}
+
+/* Skills */
+.skills span {
+  display: inline-block;
+  margin: 6px 6px 0 0;
+  padding: 6px 12px;
+  background: #f1f1f1;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* Social Links */
+.social-links {
+  margin: 20px 0;
+}
+
+.social-links nav a {
+  margin-right: 12px;
+  color: #2b7a78;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.social-links nav a:hover {
+  text-decoration: underline;
+}
+
+/* Contact Form */
+.contact-form h2 {
+  margin-bottom: 12px;
+}
+
+.contact-form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.contact-form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.contact-form button {
+  margin-top: 14px;
+  background: #2b7a78;
+  color: #fff;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.contact-form button:hover {
+  background: #226661;
+}
+
+/* Footer */
+.profile-footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #666;
+}
